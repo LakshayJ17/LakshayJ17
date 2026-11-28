@@ -28,7 +28,7 @@
 | Project | What it does | Built with |
 | --- | --- | --- |
 | [**Verbatim**](https://github.com/LakshayJ17/verbatim) · [Live](https://verbatim-eta.vercel.app) | Turns long YouTube podcasts, interviews and lectures into verified, ready-to-post quote images. | Next.js, TypeScript, Supabase, Gemini |
-| [**Resurge**](https://github.com/LakshayJ17/resurge) | A self-improving multi-agent system: 22 AI agents research a company's competitors, check every fact against its source, and publish a report site, PDF, slides and a chat over the research. | Python, FastAPI, Next.js, Qdrant, MCP |
+| [**Resurge**](https://github.com/LakshayJ17/resurge) · [Live](https://resurge.bylakshayjain.online) | A self-improving multi-agent system: 22 AI agents research a company's competitors, check every fact against its source, and publish a report site, PDF, slides and a chat over the research. | Python, FastAPI, Next.js, Qdrant, MCP |
 | [**MindIndex**](https://github.com/LakshayJ17/mindindex) · [Live](https://mindindex.bylakshayjain.online) | Document Q&A for teams across PDFs, Word files and slide decks. Every answer cites the passages it came from. | Next.js, Supabase, pgvector, OpenAI |
 | [**BlogNest**](https://github.com/LakshayJ17/BlogNest) · [Live](https://blognest.bylakshayjain.online) | Full-stack blogging platform with a rich-text editor, AI drafts and summaries, and an automatic content check before posts go public. | React, TypeScript, Express, PostgreSQL, Prisma |
 | [**Chromafy**](https://github.com/LakshayJ17/chromafy) · [Live](https://chromafy-nine.vercel.app) | Turns an ordinary photo into the same moment in a different light, using an image-editing model. | Next.js, TypeScript, Cloudflare Workers AI, Upstash Redis |
